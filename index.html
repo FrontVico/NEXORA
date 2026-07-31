@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora — Tecnologia que conecta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="IMG/logo.png">
+<link rel="stylesheet" href="CSS/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header id="header">
+  <nav>
+    <a href="#top" class="brand">
+      <img src="IMG/logo.png" alt="Nexora">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#sobre">Quem somos</a></li>
+      <li><a href="#missao">Missão &amp; visão</a></li>
+      <li><a href="#ideia">Nossa ideia</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#contato" class="nav-cta">Falar com a gente</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>Tecnologia que conecta pessoas, <span class="accent">um sistema por vez.</span></h1>
+        <p>A Nexora nasceu da união de três amigos apaixonados por tecnologia. Desenvolvemos sistemas modernos e personalizados que simplificam a gestão de negócios — da automação de processos à manutenção dos equipamentos que os fazem rodar.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5515996788811" class="btn-primary">
+            Iniciar um projeto
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+        </div>
+        <div class="hero-stats">
+          <div><b>3</b><span>Fundadores, uma base</span></div>
+          <div><b>1</b><span>Plataforma, vários segmentos</span></div>
+          <div><b>360°</b><span>Software + hardware</span></div>
+        </div>
+      </div>
+
+      <div class="hero-graphic">
+        <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gradTop" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2b6ef5"/>
+              <stop offset="100%" stop-color="#4a5cf0"/>
+            </linearGradient>
+            <linearGradient id="gradLeft" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#8c3ff2"/>
+              <stop offset="100%" stop-color="#5b3fe0"/>
+            </linearGradient>
+            <linearGradient id="gradRight" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#5b3fe0"/>
+              <stop offset="100%" stop-color="#241a5e"/>
+            </linearGradient>
+          </defs>
+
+          <!-- connecting lines -->
+          <path class="draw-line" d="M200 110 L140 190" stroke="url(#gradTop)" stroke-width="3" stroke-linecap="round"/>
+          <path class="draw-line" d="M200 110 L260 190" stroke="url(#gradTop)" stroke-width="3" stroke-linecap="round"/>
+          <path class="draw-line" d="M140 190 L260 190" stroke="url(#gradLeft)" stroke-width="3" stroke-linecap="round" style="animation-delay:.4s"/>
+
+          <!-- hex core -->
+          <polygon class="core-hex" points="200,150 245,175 245,225 200,250 155,225 155,175" fill="url(#gradLeft)" opacity="0.14" stroke="url(#gradLeft)" stroke-width="2.5"/>
+
+          <!-- top node (blue) -->
+          <g class="node float">
+            <circle class="pulse-ring" cx="200" cy="90" r="26" fill="none" stroke="#2b6ef5" stroke-width="1.5"/>
+            <circle cx="200" cy="90" r="26" fill="url(#gradTop)"/>
+          </g>
+
+          <!-- bottom left node (purple) -->
+          <g class="node float d2">
+            <circle class="pulse-ring d1" cx="140" cy="215" r="22" fill="none" stroke="#8c3ff2" stroke-width="1.5"/>
+            <circle cx="140" cy="215" r="22" fill="url(#gradLeft)"/>
+          </g>
+
+          <!-- bottom right node (indigo) -->
+          <g class="node float d3">
+            <circle class="pulse-ring d2" cx="260" cy="215" r="22" fill="none" stroke="#5b3fe0" stroke-width="1.5"/>
+            <circle cx="260" cy="215" r="22" fill="url(#gradRight)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section id="sobre">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="reveal">
+          <span class="eyebrow">Quem somos</span>
+          <h2 style="margin-top:14px;font-size:clamp(26px,3vw,34px);font-weight:700;line-height:1.2;">Três amigos, um objetivo: fazer a tecnologia render de verdade.</h2>
+        </div>
+        <div class="reveal">
+          <p>A Nexora nasceu da união de três amigos apaixonados por tecnologia e movidos pelo objetivo de desenvolver soluções que realmente façam diferença para empresas e pessoas.</p>
+          <p>Nosso foco é o desenvolvimento de <strong>sistemas modernos, intuitivos e personalizados</strong>, criados para atender desde pequenos negócios até empresas que buscam automatizar processos, aumentar a produtividade e crescer com tecnologia.</p>
+          <p>Além do desenvolvimento de software, também oferecemos <strong>manutenção e upgrades em computadores</strong>, proporcionando um atendimento completo — do sistema ao hardware que o executa.</p>
+
+          <div class="pillars" style="margin-top:32px;">
+            <div class="pillar">
+              <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+              <div><h4>Interfaces intuitivas</h4><p>Simples de usar no primeiro dia, sem curva de aprendizado.</p></div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <div><h4>Alta performance</h4><p>Sistemas rápidos, estáveis e prontos para crescer com você.</p></div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg></div>
+              <div><h4>Sob medida</h4><p>Cada solução se adapta às necessidades reais do seu negócio.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSAO / VISAO -->
+  <section id="missao" class="bg-soft">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Para onde vamos</span>
+        <h2>Missão e visão</h2>
+      </div>
+      <div class="mv-grid reveal-stagger">
+        <div class="mv-card">
+          <span class="eyebrow">Missão</span>
+          <h3>Simplificar a gestão com software de qualidade</h3>
+          <p>Desenvolver soluções tecnológicas que simplifiquem a gestão de empresas, promovendo inovação, eficiência e crescimento por meio de software de qualidade.</p>
+        </div>
+        <div class="mv-card">
+          <span class="eyebrow">Visão</span>
+          <h3>Ser referência regional — e, depois, nacional</h3>
+          <p>Ser referência regional em desenvolvimento de sistemas e, no futuro, expandir nossa atuação para todo o Brasil, com uma plataforma capaz de atender diferentes segmentos do mercado.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:56px;" class="reveal">
+        <span class="eyebrow">Nossos valores</span>
+      </div>
+      <div class="values-grid reveal-stagger" style="margin-top:20px;">
+        <div class="value-card"><div class="value-dot"></div><h4>Inovação constante</h4><p>Buscamos novas formas de resolver problemas antigos.</p></div>
+        <div class="value-card"><div class="value-dot"></div><h4>Compromisso com o cliente</h4><p>O sucesso do cliente é o critério que define um bom projeto.</p></div>
+        <div class="value-card"><div class="value-dot"></div><h4>Transparência</h4><p>Comunicação clara em cada etapa, sem letras miúdas.</p></div>
+        <div class="value-card"><div class="value-dot"></div><h4>Qualidade em cada projeto</h4><p>Nenhum entregável sai sem o cuidado que ele merece.</p></div>
+        <div class="value-card"><div class="value-dot"></div><h4>Evolução contínua</h4><p>Aprendemos e melhoramos a cada sistema que construímos.</p></div>
+        <div class="value-card"><div class="value-dot"></div><h4>Trabalho em equipe</h4><p>Três fundadores, uma só visão de como fazer acontecer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSSA IDEIA -->
+  <section id="ideia" class="idea-section">
+    <div class="wrap">
+      <div class="idea-layout">
+        <div class="idea-copy reveal">
+          <span class="eyebrow">Nossa ideia</span>
+          <h2 style="margin-top:14px;font-size:clamp(26px,3vw,34px);font-weight:700;line-height:1.2;">Uma base tecnológica. Vários negócios.</h2>
+          <p>A Nexora está construindo uma plataforma de <strong>sistemas modulares</strong>, onde uma única base tecnológica atende diversos tipos de negócio — mercados, farmácias, oficinas, restaurantes, lojas, clínicas e outros segmentos.</p>
+          <p>Isso permite entregar soluções mais rápidas, escaláveis e personalizadas, reduzindo custos de desenvolvimento e garantindo uma experiência consistente para cada cliente.</p>
+          <div class="segment-tags">
+            <span>Mercados</span>
+            <span>Farmácias</span>
+            <span>Oficinas</span>
+            <span>Restaurantes</span>
+            <span>Lojas</span>
+            <span>Clínicas</span>
+          </div>
+        </div>
+
+        <div class="module-diagram reveal">
+          <svg viewBox="0 0 440 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2b6ef5"/>
+                <stop offset="50%" stop-color="#5b3fe0"/>
+                <stop offset="100%" stop-color="#8c3ff2"/>
+              </linearGradient>
+            </defs>
+            <!-- spokes -->
+            <g stroke="#d7dbf0" stroke-width="1.6">
+              <line x1="220" y1="220" x2="220" y2="70"/>
+              <line x1="220" y1="220" x2="352" y2="145"/>
+              <line x1="220" y1="220" x2="352" y2="295"/>
+              <line x1="220" y1="220" x2="220" y2="370"/>
+              <line x1="220" y1="220" x2="88" y2="295"/>
+              <line x1="220" y1="220" x2="88" y2="145"/>
+            </g>
+
+            <!-- core hex -->
+            <polygon class="core-hex" points="220,175 258,197 258,243 220,265 182,243 182,197" fill="url(#coreGrad)"/>
+            <text x="220" y="223" text-anchor="middle" fill="#fff" font-family="Space Grotesk" font-weight="700" font-size="13">NEXORA</text>
+
+            <!-- segment nodes -->
+            <g class="seg-node">
+              <circle class="seg-circle" cx="220" cy="70" r="30" fill="#fff" stroke="#e8eaf6" stroke-width="1.5"/>
+              <text x="220" y="75" text-anchor="middle" font-size="11" fill="#11132b">Mercados</text>
+            </g>
+            <g class="seg-node">
+              <circle class="seg-circle" cx="352" cy="145" r="30" fill="#fff" stroke="#e8eaf6" stroke-width="1.5"/>
+              <text x="352" y="150" text-anchor="middle" font-size="11" fill="#11132b">Farmácias</text>
+            </g>
+            <g class="seg-node">
+              <circle class="seg-circle" cx="352" cy="295" r="30" fill="#fff" stroke="#e8eaf6" stroke-width="1.5"/>
+              <text x="352" y="300" text-anchor="middle" font-size="11" fill="#11132b">Oficinas</text>
+            </g>
+            <g class="seg-node">
+              <circle class="seg-circle" cx="220" cy="370" r="30" fill="#fff" stroke="#e8eaf6" stroke-width="1.5"/>
+              <text x="220" y="375" text-anchor="middle" font-size="10.5" fill="#11132b">Restaurantes</text>
+            </g>
+            <g class="seg-node">
+              <circle class="seg-circle" cx="88" cy="295" r="30" fill="#fff" stroke="#e8eaf6" stroke-width="1.5"/>
+              <text x="88" y="300" text-anchor="middle" font-size="11" fill="#11132b">Lojas</text>
+            </g>
+            <g class="seg-node">
+              <circle class="seg-circle" cx="88" cy="145" r="30" fill="#fff" stroke="#e8eaf6" stroke-width="1.5"/>
+              <text x="88" y="150" text-anchor="middle" font-size="11" fill="#11132b">Clínicas</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section id="equipe" class="bg-soft">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Integrantes</span>
+        <h2>As pessoas por trás da Nexora</h2>
+        <p>Três fundadores, três frentes complementares — software, arquitetura e hardware — trabalhando como uma equipe só.</p>
+      </div>
+      <div class="team-grid reveal-stagger">
+        <div class="team-card">
+          <div class="avatar">VR</div>
+          <h3>Vinícius Ramos</h3>
+          <span class="team-role">Co-fundador</span>
+          <p>Desenvolvimento de software e arquitetura de sistemas — cuida da fundação técnica que sustenta a plataforma modular da Nexora.</p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">GY</div>
+          <h3>Guilherme Yuji</h3>
+          <span class="team-role">Co-fundador</span>
+          <p>Desenvolvimento e soluções tecnológicas — transforma as necessidades de cada cliente em sistemas funcionais e sob medida.</p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">LF</div>
+          <h3>Leonardo Feitosa</h3>
+          <span class="team-role">Co-fundador</span>
+          <p>Hardware, suporte técnico e atendimento — garante que os equipamentos por trás do software rodem sem interrupções.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contato">
+    <div class="cta reveal">
+      <span class="eyebrow">Vamos conversar</span>
+      <h2>Pronto para colocar o seu negócio em outra base?</h2>
+      <p>Conte pra gente qual processo você quer automatizar. A gente te mostra como a Nexora se encaixa no seu segmento.</p>
+      <a href="https://wa.me/5515996788811" class="btn-primary">
+        Falar com a Nexora
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand"><img src="IMG/logo.png" alt="Nexora"></a>
+        <p>Sistemas modulares e suporte técnico completo para negócios que querem crescer com tecnologia.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Empresa</h5>
+          <a href="#sobre">Quem somos</a>
+          <a href="#missao">Missão &amp; visão</a>
+          <a href="#equipe">Equipe</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <a href="nexoracontato@gmail.com.br">nexoracontato@gmail.com.br</a>
+          <a href="#ideia">Nossa plataforma</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Nexora. Todos os direitos reservados.</span>
+      <span>Feito por três amigos, com tecnologia.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // header scroll state
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 12);
+  });
+
+  // mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
+
+  // staggered children delay
+  document.querySelectorAll('.reveal-stagger').forEach(group => {
+    [...group.children].forEach((child, i) => {
+      child.style.transitionDelay = (i * 90) + 'ms';
+    });
+  });
+</script>
+
+</body>
+</html>
